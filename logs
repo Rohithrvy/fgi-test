@@ -44,3 +44,9 @@ Server: UAT Enviroment
 <
 * Connection #0 to host localhost left intact
 [wso2carbon@mumhoidevapinl03 bin]$
+
+
+
+curl -vk --resolve \
+uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 \
+https://uat-internal-apim.generalicentralinsurance.com:9443/devportal/apis
