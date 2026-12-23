@@ -5,3 +5,108 @@ FgApi!2026
 curl -vk --resolve \
 uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 \
 "https://uat-internal-apim.generalicentralinsurance.com:9443/devportal/site/public/theme/userTheme.js"
+
+
+
+[wso2carbon@mumhoidevapinl03 ~]$ curl -vk --resolve \
+> uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 \
+> "https://uat-internal-apim.generalicentralinsurance.com:9443/devportal/site/public/theme/userTheme.js"
+* Added uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 to DNS cache
+* Hostname uat-internal-apim.generalicentralinsurance.com was found in DNS cache
+*   Trying 127.0.0.1...
+* TCP_NODELAY set
+* Connected to uat-internal-apim.generalicentralinsurance.com (127.0.0.1) port 9443 (#0)
+* ALPN, offering h2
+* ALPN, offering http/1.1
+* successfully set certificate verify locations:
+*   CAfile: /etc/pki/tls/certs/ca-bundle.crt
+  CApath: none
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+* TLSv1.2 (IN), TLS handshake, Certificate (11):
+* TLSv1.2 (IN), TLS handshake, Server key exchange (12):
+* TLSv1.2 (IN), TLS handshake, Server finished (14):
+* TLSv1.2 (OUT), TLS handshake, Client key exchange (16):
+* TLSv1.2 (OUT), TLS change cipher, Change cipher spec (1):
+* TLSv1.2 (OUT), TLS handshake, Finished (20):
+* TLSv1.2 (IN), TLS handshake, Finished (20):
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES256-GCM-SHA384
+* ALPN, server did not agree to a protocol
+* Server certificate:
+*  subject: C=IN; ST=Maharashtra; L=Mumbai; O=FUTURE GENERALI INDIA INSURANCE COMPANY LIMITED; OU=FUTURE GENERALI INDIA INSURANCE COMPANY LIMITED; CN=*.generalicentralinsurance.com
+*  start date: Dec 31 07:59:11 2025 GMT
+*  expire date: Dec 29 07:59:11 2035 GMT
+*  issuer: C=IN; ST=Maharashtra; L=Mumbai; O=FUTURE GENERALI INDIA INSURANCE COMPANY LIMITED; OU=FUTURE GENERALI INDIA INSURANCE COMPANY LIMITED; CN=*.generalicentralinsurance.com
+*  SSL certificate verify result: self signed certificate (18), continuing anyway.
+> GET /devportal/site/public/theme/userTheme.js HTTP/1.1
+> Host: uat-internal-apim.generalicentralinsurance.com:9443
+> User-Agent: curl/7.61.1
+> Accept: */*
+>
+< HTTP/1.1 200
+< X-WSO2-TraceId: fa80fb4f-377a-4aca-a5db-cbfc0799570a
+< X-Frame-Options: DENY
+< X-Content-Type-Options: nosniff
+< Cache-Control: no-store, no-cache, must-revalidate, private
+< Set-Cookie: JSESSIONID=0AEDAC499C38E941B8582E517FC8CCC37F7DCC21E8F441F4C9928026FBB97F98296B050A0B449F5B397A3022432E6FCD607641DD3BE5CC236676D71A9E222FDACAF9AD4F30D41E5345378252B06D85F236611DF22C6E795461AA78DF6842D4E3607AE41A6754939A2EA3BDD9F3D5CA6B4FEBDA47BB820AF4443B11713F9A8D86; Path=/devportal; Secure; HttpOnly
+< Content-Type: application/javascript;charset=ISO-8859-1
+< Content-Length: 1407
+< Date: Wed, 23 Dec 2026 07:08:49 GMT
+< Server: UAT Enviroment
+<
+const Configurations = {
+  "palette": {
+    "primary": {
+      "main": "#a72b2b"
+    }
+  },
+  "custom": {
+    "appBar": {
+      "logo": "/site/public/images/logo.png",
+      "logoHeight": 40.0,
+      "logoWidth": 150.0,
+      "background": "#cfcfcf",
+      "backgroundImage": "/site/public/images/appbarBack.png",
+      "searchInputBackground": "#fff",
+      "searchInputActiveBackground": "#fff",
+      "activeBackground": "#a91f20",
+      "showSearch": true,
+      "drawerWidth": 200.0
+    },
+    "leftMenu": {
+      "position": "vertical-left",
+      "style": "icon left",
+      "iconSize": 24.0,
+      "leftMenuTextStyle": "uppercase",
+      "width": 180.0,
+      "background": "#2a0000",
+      "backgroundImage": "/site/public/images/leftMenuBack.png",
+      "leftMenuActive": "#7b5d5d",
+      "leftMenuActiveSubmenu": "#7b5d5d",
+      "activeBackground": "#7b5d5d",
+      "rootIconVisible": false,
+      "rootIconSize": 42.0,
+      "rootIconTextVisible": false,
+      "rootBackground": "#000"
+    },
+    "landingPage": {
+      "active": false
+    },
+    "footer": {
+      "dangerMode": false,
+      "active": true,
+      "footerHTML": "",
+      "text": "Copyright ▒ 2024. Generali Central Insurance Company Ltd. All Rights Reserved.",
+      "background": "#000",
+      "color": "#fff",
+      "height": 50.0
+    },
+    "title": {
+      "prefix": "[Devportal]",
+      "sufix": "- GCI APIM"
+    }
+  }
+};
+* Connection #0 to host uat-internal-apim.generalicentralinsurance.com left intact
+[wso2carbon@mumhoidevapinl03 ~]$
+
