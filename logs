@@ -8,6 +8,12 @@ uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 \
 
 
 
+curl -6 -vk "https://uat-internal-apim.generalicentralinsurance.com:9443/devportal/site/public/theme/userTheme.js"
+
+
+
+
+
 [wso2carbon@mumhoidevapinl03 ~]$ curl -vk --resolve \
 > uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 \
 > "https://uat-internal-apim.generalicentralinsurance.com:9443/devportal/site/public/theme/userTheme.js"
