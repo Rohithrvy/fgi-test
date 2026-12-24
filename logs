@@ -14,6 +14,9 @@ curl -6 -vk "https://uat-internal-apim.generalicentralinsurance.com:9443/devport
 
 
 
+curl -X 'POST' \  'https://healthuat.generalicentralinsurance.com/HealthClaimProcessAPI/api/HealthClaim_V1/GetHospitalTDSExemptionDetails' \  -H 'accept: */*' \  -H 'Content-Type: application/json' \  -d '{"ClaimNumber":"CLM123491","PanNumber":"AABTA3774E","ApprovedAmount":"200","ClaimType":"Cashless","UniqueRequestID":"534747","SystemName":"HB"}'
+
+
 [wso2carbon@mumhoidevapinl03 ~]$ curl -vk --resolve \
 > uat-internal-apim.generalicentralinsurance.com:9443:127.0.0.1 \
 > "https://uat-internal-apim.generalicentralinsurance.com:9443/devportal/site/public/theme/userTheme.js"
